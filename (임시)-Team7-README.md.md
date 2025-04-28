@@ -17,7 +17,7 @@
 심민혁: [개인 Github 링크](https://github.com/minhyuksim)
 
 
-전종현: [개인 Github 링크](https://github.com/JJHyunDev)
+정종현: [개인 Github 링크](https://github.com/JJHyunDev)
 
 
 한상엽: [개인 Github 링크](https://github.com/sangyeobhan)
