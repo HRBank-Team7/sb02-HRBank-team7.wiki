@@ -1,3 +1,7 @@
+# 최종 ERD
+<img width="1105" alt="Screenshot 2025-04-28 at 10 27 27 AM" src="https://github.com/user-attachments/assets/80af56a6-c53f-4f8a-ab12-81744d564eb0" />
+
+
 # 비즈니스 규칙 및 제약사항
 ## 부서 관리 기능
 - 부서 필드: id, 이름, 설명, 설립일, createdAt, updatedAt
