@@ -8,8 +8,8 @@
 
 # 결과물 목록
 
-[시연 영상] (https://drive.google.com/file/d/1GNP_RgTL4r9tuF3bv8edO3RVdkyO-gwh/view?usp=drive_link)
+🎥 [시연 영상](https://drive.google.com/file/d/1GNP_RgTL4r9tuF3bv8edO3RVdkyO-gwh/view?usp=drive_link)
 
-[배포된 서비스 링크] (https://sb02-hrbank-team7-production-bab1.up.railway.app/dashboard)
+🚀 [배포된 서비스 링크](https://sb02-hrbank-team7-production-bab1.up.railway.app/dashboard)
 
-[팀문서 링크] (https://github.com/HRBank-Team7/sb02-HRBank-team7/wiki)
+📚 [팀문서 링크](https://github.com/HRBank-Team7/sb02-HRBank-team7/wiki)
