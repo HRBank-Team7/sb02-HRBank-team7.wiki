@@ -1,4 +1,4 @@
-# Entity Digram
+# Entity Diagram
 ![image](https://github.com/user-attachments/assets/c099cc20-c9e0-4b83-aa0f-2af68105af51)
 
 
