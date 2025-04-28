@@ -13,3 +13,5 @@
 🚀 [배포된 서비스 링크](https://sb02-hrbank-team7-production-bab1.up.railway.app/dashboard)
 
 📚 [팀문서 링크](https://github.com/HRBank-Team7/sb02-HRBank-team7/wiki)
+
+✍️ [4L회고](https://www.notion.so/codeit/1cf6fd228e8d80788c92e986904cc477?v=1cf6fd228e8d81ea9ff1000cacc84f3e)
