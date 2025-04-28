@@ -14,4 +14,4 @@
 
 🖋️ [데일리 스크럼](https://github.com/HRBank-Team7/sb02-HRBank-team7/wiki/%F0%9F%A7%98-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
-🚅 [테스트용 더미 데이터](https://www.notion.so/1df52fb5c57a80069916f4c926727d71)
+🚅 [테스트용 더미 데이터](https://github.com/HRBank-Team7/sb02-HRBank-team7/wiki/%F0%9F%9A%85-%ED%85%8C%EC%8A%A4%ED%8A%B8%EC%9A%A9-%EB%8D%94%EB%AF%B8-%EB%8D%B0%EC%9D%B4%ED%84%B0)
