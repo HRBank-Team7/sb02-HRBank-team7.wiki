@@ -8,6 +8,6 @@
 
 🙏 [프로젝트 대시보드](https://github.com/orgs/HRBank-Team7/projects/2/views/1)
 
-🤯 [DB 설계 과정, ERD (공사중)](https://drive.google.com/file/d/1zdz--poJn18wHH92f0rebpGIdig83sGt/view?usp=sharing)
+🤯 [DB 설계 과정, ERD](https://github.com/HRBank-Team7/sb02-HRBank-team7/wiki/%F0%9F%A4%AF-ERD-%EC%84%A4%EA%B3%84-%EA%B3%BC%EC%A0%95)
 
 🥳 [엔티티 다이어그램 (공사중)](https://drive.google.com/file/d/1gkojIMZDHTWyaqmuVmD-zXJQsWV4mldy/view?usp=sharing)
