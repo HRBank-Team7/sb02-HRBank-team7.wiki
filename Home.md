@@ -11,3 +11,7 @@
 🤯 [DB 설계 과정, ERD](https://github.com/HRBank-Team7/sb02-HRBank-team7/wiki/%F0%9F%A4%AF-ERD-%EC%84%A4%EA%B3%84-%EA%B3%BC%EC%A0%95)
 
 🥳 [엔티티 다이어그램 (공사중)](https://drive.google.com/file/d/1gkojIMZDHTWyaqmuVmD-zXJQsWV4mldy/view?usp=sharing)
+
+🖋️ [데일리 스크럼](https://www.notion.so/1de52fb5c57a803bbb78e38dbec86107)
+
+🚅 [테스트용 더미 데이터](https://www.notion.so/1df52fb5c57a80069916f4c926727d71)
