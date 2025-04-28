@@ -12,6 +12,6 @@
 
 🥳 [엔티티 다이어그램 (공사중)](https://drive.google.com/file/d/1gkojIMZDHTWyaqmuVmD-zXJQsWV4mldy/view?usp=sharing)
 
-🖋️ [데일리 스크럼](https://www.notion.so/1de52fb5c57a803bbb78e38dbec86107)
+🖋️ [데일리 스크럼](https://github.com/HRBank-Team7/sb02-HRBank-team7/wiki/%F0%9F%A7%98-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 🚅 [테스트용 더미 데이터](https://www.notion.so/1df52fb5c57a80069916f4c926727d71)
