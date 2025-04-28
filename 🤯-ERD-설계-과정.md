@@ -1,3 +1,7 @@
+# Entity Digram
+![image](https://github.com/user-attachments/assets/c099cc20-c9e0-4b83-aa0f-2af68105af51)
+
+
 # 최종 ERD
 <img width="1105" alt="Screenshot 2025-04-28 at 10 27 27 AM" src="https://github.com/user-attachments/assets/80af56a6-c53f-4f8a-ab12-81744d564eb0" />
 
