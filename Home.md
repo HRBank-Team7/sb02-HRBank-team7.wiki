@@ -4,7 +4,7 @@
 
 🍦[프로토 타입](http://sprint-project-1196140422.ap-northeast-2.elb.amazonaws.com/sb/hrbank/dashboard)
 
-💡 [계획서](https://www.notion.so/1dd52fb5c57a80619fd6c123cdf6be94)
+💡 [계획서](https://aware-bergamot-e46.notion.site/1dd52fb5c57a80619fd6c123cdf6be94?pvs=4)
 
 🙏 [프로젝트 대시보드](https://github.com/orgs/HRBank-Team7/projects/2/views/1)
 
